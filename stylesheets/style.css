@@ -12,10 +12,14 @@ a {
 button {
   cursor: pointer; }
 
+.contactIcon {
+  height: 20px;
+  width: 20px; }
+
 .section {
-  height: 50vh;
-  background: lightgrey;
-  border: 1px solid white; }
+  margin-bottom: 5px;
+  padding: 5px;
+  min-height: 50vh; }
 
 nav {
   font-variant: small-caps; }
@@ -25,13 +29,20 @@ nav {
   flex-direction: column;
   align-items: center; }
   #desktopNav #header {
+    position: relative;
     display: inline-block;
     display: flex;
     flex-flow: row nowrap;
     justify-content: center; }
+    #desktopNav #header img {
+      width: 40%;
+      height: 40%; }
     #desktopNav #header h2 {
-      margin-left: 75px;
-      width: 200px; }
+      position: absolute;
+      right: 25px;
+      top: 10px;
+      width: 200px;
+      font-size: 1.8em; }
   #desktopNav .links {
     display: flex;
     flex-flow: row nowrap;
@@ -39,9 +50,6 @@ nav {
     width: 100%;
     border-top: 1px solid black;
     border-bottom: 1px solid black; }
-  #desktopNav img {
-    width: 25%;
-    height: 25%; }
   #desktopNav p {
     width: 20%;
     display: flex;
@@ -54,11 +62,9 @@ main {
     width: 100%; }
 
 #contactUs {
-  position: fixed;
-  top: 0;
   display: flex;
   flex-flow: row nowrap;
-  height: auto; }
+  justify-content: space-around; }
   #contactUs p {
     margin: 0;
     display: flex;
@@ -71,17 +77,28 @@ main {
       height: 15px; }
 
 #content {
-  height: 250px;
   display: flex;
   flex-flow: row-reverse; }
+  #content main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 73%; }
+    #content main p {
+      font-size: 1.2em;
+      width: 70%; }
 
 #mapWrap {
-  height: 100%;
-  width: 100%; }
+  padding: 5px;
+  height: 60%;
+  width: 25%;
+  border: 1px solid black;
+  border-radius: 3px; }
 
 #map {
-  height: 100%;
-  width: 100%; }
+  height: 200px;
+  width: 100%;
+  background: red; }
 
 .mobile {
   display: none !important; }

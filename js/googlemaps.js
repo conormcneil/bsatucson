@@ -24,6 +24,5 @@ function initMap() {
     }
   });
 
-  // InfoWindow.open(map, marker); // TODO original
-  map.open(map);
+  // infowindow.open(map, marker);
 }
