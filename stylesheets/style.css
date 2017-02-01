@@ -19,14 +19,11 @@ button {
 
 .section {
   padding: 5px;
-  min-height: 50vh;
-  background: #FDD835; }
+  min-height: 50vh; }
 
 .section-alt {
   padding: 5px;
-  min-height: 50vh;
-  background: #00695C;
-  color: white; }
+  min-height: 50vh; }
 
 nav {
   font-variant: small-caps; }
