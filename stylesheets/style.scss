@@ -6,6 +6,7 @@ body {
   padding: 0;
   max-width: 1000px;
   font-family: $fontMain;
+  color: rgba(0,0,0,0.77);
 }
 a {
   color: inherit;
@@ -23,7 +24,6 @@ button {
   margin-bottom: 5px;
   padding: 5px;
   min-height: 50vh;
-  // background: #FDD835;
 }
 nav {
   font-variant: small-caps;
@@ -65,7 +65,7 @@ nav {
     justify-content: center;
   }
 }
-main {
+#indexMain {
   width: 100%;
   img {
     width: 100%;

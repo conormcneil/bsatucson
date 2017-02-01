@@ -1,0 +1,12 @@
+#contactUsMain {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+  align-items: center;
+  height: 350px;
+  width: 100%; }
+
+#contactUsDetails {
+  text-shadow: 1px 1px 3px grey; }
+
+/*# sourceMappingURL=contact-us.css.map */
