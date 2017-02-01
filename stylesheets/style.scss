@@ -20,10 +20,17 @@ button {
   width: 20px;
 }
 .section {
-  margin-bottom: 5px;
+  // margin-bottom: 5px;
   padding: 5px;
   min-height: 50vh;
-  // background: #FDD835;
+  background: #FDD835;
+}
+.section-alt {
+  // margin-bottom: 5px;
+  padding: 5px;
+  min-height: 50vh;
+  background: #00695C;
+  color: white;
 }
 nav {
   font-variant: small-caps;
