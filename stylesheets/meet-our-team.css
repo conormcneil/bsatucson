@@ -1,6 +1,7 @@
 .teamMember {
   margin: 0 auto;
   margin-bottom: 35px;
+  padding: 3px;
   border: 1px solid black;
   display: flex;
   flex-flow: row nowrap;
@@ -8,7 +9,26 @@
   width: 80%; }
   .teamMember img {
     margin: 10px;
-    height: 115px;
-    width: 95px; }
+    height: 155px;
+    width: 115px; }
+
+.contactUs {
+  display: flex;
+  flex-flow: row-reverse;
+  margin-right: 9%; }
+  .contactUs main {
+    display: flex;
+    justify-content: center;
+    align-items: center; }
+    .contactUs main p {
+      font-size: 1.2em;
+      width: 70%; }
+
+#mapWrap {
+  padding: 5px;
+  height: 60%;
+  width: 45%;
+  border: 1px solid black;
+  border-radius: 3px; }
 
 /*# sourceMappingURL=meet-our-team.css.map */

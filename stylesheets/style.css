@@ -82,8 +82,7 @@ main {
   #content main {
     display: flex;
     justify-content: center;
-    align-items: center;
-    width: 73%; }
+    align-items: center; }
     #content main p {
       font-size: 1.2em;
       width: 70%; }
@@ -91,7 +90,7 @@ main {
 #mapWrap {
   padding: 5px;
   height: 60%;
-  width: 25%;
+  width: 45%;
   border: 1px solid black;
   border-radius: 3px; }
 
