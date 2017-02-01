@@ -1,0 +1,25 @@
+#mainContent {
+  display: flex; }
+  #mainContent #ourServices {
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 5px; }
+
+.contactUs {
+  width: 100%;
+  display: flex;
+  flex-direction: column; }
+  .contactUs #mapWrap {
+    width: 30%;
+    border: 1px solid black;
+    border-radius: 3px;
+    align-self: flex-end; }
+  .contactUs p {
+    margin: 0;
+    align-self: flex-end; }
+  .contactUs #map {
+    width: 100%;
+    height: 80%; }
+
+/*# sourceMappingURL=our-services.css.map */

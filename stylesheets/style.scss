@@ -15,6 +15,11 @@ button {
   cursor: pointer;
 }
 
+.section {
+  height: 50vh;
+  background: lightgrey;
+  border: 1px solid white;
+}
 nav {
   font-variant: small-caps;
 }
@@ -84,7 +89,6 @@ main {
 #mapWrap {
   height: 100%;
   width: 100%;
-  background: red;
 }
 #map {
   height: 100%;
