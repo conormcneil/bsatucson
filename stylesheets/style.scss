@@ -1,4 +1,6 @@
 $fontMain: 'Raleway', sans-serif;
+$teal: #00695C;
+$gold: #FDD835;
 
 body {
   margin: 0 auto;
@@ -6,6 +8,7 @@ body {
   padding: 0;
   max-width: 1000px;
   font-family: $fontMain;
+  color: rgba(0,0,0,0.77);
 }
 a {
   color: inherit;
@@ -20,13 +23,11 @@ button {
   width: 20px;
 }
 .section {
-  // margin-bottom: 5px;
   padding: 5px;
   min-height: 50vh;
   background: #FDD835;
 }
 .section-alt {
-  // margin-bottom: 5px;
   padding: 5px;
   min-height: 50vh;
   background: #00695C;
@@ -72,10 +73,21 @@ nav {
     justify-content: center;
   }
 }
-main {
+#indexMain {
   width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  border-bottom: 1px solid black;
   img {
-    width: 100%;
+    width: 75%;
+    height: 75%;
+  }
+  #highlights {
+    padding: 5px;
+    width: 25%;
+    border: 1px solid black;
+    border-top: none;
+    border-bottom: none;
   }
 }
 #contactUs {
@@ -96,12 +108,32 @@ main {
   }
 }
 #content {
+  margin-top: 10px;
+  padding: 10px;
   display: flex;
-  flex-flow: row-reverse;
+  flex-flow: row nowrap;
+  min-height: 50vh;
   main {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    justify-content: space-around;
     align-items: center;
+    #features {
+      display: flex;
+      flex-flow: row nowrap;
+      justify-content: space-between;
+      text-align: center;
+      .feature {
+        margin: 5px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        p {
+          font-size: 0.8em;
+        }
+      }
+    }
     p {
       font-size: 1.2em;
       width: 70%;
@@ -109,16 +141,14 @@ main {
   }
 }
 #mapWrap {
-  padding: 5px;
+  padding: 8px;
   height: 60%;
-  width: 45%;
+  width: 25%;
   border: 1px solid black;
-  border-radius: 3px;
 }
 #map {
   height: 200px;
   width: 100%;
-  background: red;
 }
 
 // Responsive CSS
