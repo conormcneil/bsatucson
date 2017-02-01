@@ -1,0 +1,14 @@
+.teamMember {
+  margin: 0 auto;
+  margin-bottom: 35px;
+  border: 1px solid black;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  width: 80%;
+  img {
+    margin: 10px;
+    height: 115px;
+    width: 95px;
+  }
+}

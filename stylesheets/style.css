@@ -1,5 +1,6 @@
 body {
   margin: 0 auto;
+  margin-bottom: 150px;
   padding: 0;
   max-width: 1000px;
   font-family: "Raleway", sans-serif; }
@@ -48,6 +49,8 @@ main {
     width: 100%; }
 
 #contactUs {
+  position: fixed;
+  top: 0;
   display: flex;
   flex-flow: row nowrap;
   height: auto; }
@@ -62,8 +65,19 @@ main {
       padding: 5px;
       height: 15px; }
 
+#content {
+  height: 250px;
+  display: flex;
+  flex-flow: row-reverse; }
+
+#mapWrap {
+  height: 100%;
+  width: 100%;
+  background: red; }
+
 #map {
-  height: 250px; }
+  height: 100%;
+  width: 100%; }
 
 .mobile {
   display: none !important; }
