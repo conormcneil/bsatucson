@@ -46,16 +46,18 @@ nav {
     display: flex;
     flex-flow: row nowrap;
     justify-content: center;
+    width: 100%;
     img {
       width: 40%;
       height: 40%;
     }
     h2 {
       position: absolute;
-      right: 25px;
-      top: 10px;
+      right: 45px;
+      top: 50px;
       width: 200px;
       font-size: 1.8em;
+      text-shadow: 1px 1px 3px grey;
     }
   }
   .links {
@@ -113,11 +115,22 @@ nav {
   display: flex;
   flex-flow: row nowrap;
   min-height: 50vh;
+  width: 100%;
+  #mapWrap {
+    padding: 8px;
+    height: 60%;
+    border: 1px solid black;
+    #map {
+      height: 200px;
+      width: 100%;
+    }
+  }
   main {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
     align-items: center;
+    width: 70%;
     #features {
       display: flex;
       flex-flow: row nowrap;
@@ -139,16 +152,6 @@ nav {
       width: 70%;
     }
   }
-}
-#mapWrap {
-  padding: 8px;
-  height: 60%;
-  width: 25%;
-  border: 1px solid black;
-}
-#map {
-  height: 200px;
-  width: 100%;
 }
 
 // Responsive CSS
