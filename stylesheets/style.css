@@ -26,7 +26,8 @@ button {
   min-height: 50vh; }
 
 nav {
-  font-variant: small-caps; }
+  font-variant: small-caps;
+  text-shadow: 1px 1px 3px grey; }
 
 #desktopNav {
   display: flex;
