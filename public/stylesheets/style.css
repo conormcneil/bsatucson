@@ -165,7 +165,8 @@ nav {
     flex-flow: column;
     border: none; }
     #indexMain img {
-      width: 100%; }
+      width: 100%;
+      border: none; }
     #indexMain #highlights {
       margin: 0 auto;
       padding: 0;
