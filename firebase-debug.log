@@ -1,0 +1,23 @@
+[debug] ----------------------------------------------------------------------
+[debug] Command:      /Users/conorkingston/.nvm/versions/node/v6.3.1/bin/node /Users/conorkingston/.nvm/versions/node/v6.3.1/bin/firebase deploy
+[debug] CLI Version:  3.2.2
+[debug] Platform:     darwin
+[debug] Node Version: v6.3.1
+[debug] Time:         Mon Feb 06 2017 19:02:20 GMT-0700 (MST)
+[debug] ----------------------------------------------------------------------
+[debug] 
+[debug] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase"]
+[debug] >>> HTTP REQUEST GET https://admin.firebase.com/v1/projects/bsa-tucson-149721  
+ Mon Feb 06 2017 19:02:20 GMT-0700 (MST)
+[debug] <<< HTTP RESPONSE 200
+[debug] >>> HTTP REQUEST GET https://admin.firebase.com/v1/database/bsa-tucson-149721/tokens  
+ Mon Feb 06 2017 19:02:21 GMT-0700 (MST)
+[debug] <<< HTTP RESPONSE 200
+[info] 
+[info] === Deploying to 'bsa-tucson-149721'...
+[info] 
+[info] i  deploying hosting
+[info] ✔  database: rules ready to deploy.
+[info] i  hosting: preparing public directory for upload...
+[debug] >>> HTTP REQUEST PUT https://deploy.firebase.com/v1/hosting/bsa-tucson-149721/uploads/-KcLIfki0F4blrlXRY7J?fileCount=41&message=  
+ Mon Feb 06 2017 19:02:23 GMT-0700 (MST)
