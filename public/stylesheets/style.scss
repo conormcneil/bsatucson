@@ -1,6 +1,6 @@
 $fontMain: 'Raleway', sans-serif;
-$teal: #00695C;
-$gold: #FDD835;
+$teal: #01494f;
+$gold: #b19748;
 
 body {
   margin: 0 auto;
@@ -9,6 +9,7 @@ body {
   max-width: 1000px;
   font-family: $fontMain;
   color: rgba(0,0,0,0.77);
+  // color: $teal;
 }
 a {
   color: inherit;
@@ -169,18 +170,56 @@ nav {
   }
   #mobileNav {
     display: flex;
-    flex-flow: row nowrap;
+    flex-flow: column;
+    align-items: center;
     img {
-      width: 35%;
-      height: 35%;
+      width: 100%;
+      height: 100%;
     }
     #contactUsMobile {
+      width: 100%;
       display: flex;
-      flex-direction: column;
+      flex-flow: row nowrap;
+      justify-content: space-around;
+      p {
+        margin: 0;
+      }
       img {
         height: 15px;
         width: 15px;
       }
+    }
+  }
+  #indexMain {
+    flex-flow: column;
+    border: none;
+    img {
+      width: 100%;
+    }
+    #highlights {
+      margin: 0 auto;
+      padding: 0;
+      border: none;
+      width: 95%;
+      text-align: center;
+    }
+  }
+  #content {
+    width: 100%;
+    padding: 0;
+    flex-flow: column-reverse;
+    main {
+      width: 100%;
+      #features {
+        width: 100%;
+        flex-flow: column;
+        .feature {
+          margin-bottom: 25px;
+        }
+      }
+    }
+    #mapWrap {
+      border: none;
     }
   }
 }
