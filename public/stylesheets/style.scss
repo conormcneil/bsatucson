@@ -222,4 +222,11 @@ nav {
       border: none;
     }
   }
+  .mobile-links {
+    padding: 3px;
+    width: calc(100% - 24px);
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+  }
 }

@@ -182,6 +182,13 @@ nav {
         #content main #features .feature {
           margin-bottom: 25px; }
     #content #mapWrap {
-      border: none; } }
+      border: none; }
+
+  .mobile-links {
+    padding: 3px;
+    width: calc(100% - 24px);
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between; } }
 
 /*# sourceMappingURL=style.css.map */
