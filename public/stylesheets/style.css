@@ -134,6 +134,17 @@ nav {
       font-size: 1.2em;
       width: 70%; }
 
+#contactUsMain {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+  align-items: center;
+  height: 350px;
+  width: 100%; }
+
+#contactUsDetails {
+  text-shadow: 1px 1px 3px grey; }
+
 .mobile {
   display: none !important; }
 
