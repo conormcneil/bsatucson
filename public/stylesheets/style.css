@@ -86,13 +86,14 @@ nav {
   flex-flow: row nowrap;
   justify-content: space-around;
   margin: 0 auto; }
-  #contactUs p {
+  #contactUs .contactInfo {
+    font-size: 1.6em;
     margin: 0;
     display: flex;
     flex-flow: row nowrap;
     align-items: center;
     justify-content: center; }
-    #contactUs p img {
+    #contactUs .contactInfo img {
       padding: 5px;
       height: 15px; }
 
