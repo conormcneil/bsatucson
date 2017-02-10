@@ -59,6 +59,7 @@ nav {
     border-top: 1px solid black;
     border-bottom: 1px solid black; }
   #desktopNav p {
+    margin: 5px;
     width: 20%;
     display: flex;
     align-items: center;
@@ -83,15 +84,14 @@ nav {
 #contactUs {
   display: flex;
   flex-flow: row nowrap;
-  justify-content: space-between;
+  justify-content: space-around;
   margin: 0 auto; }
   #contactUs p {
     margin: 0;
     display: flex;
     flex-flow: row nowrap;
     align-items: center;
-    justify-content: center;
-    width: 50%; }
+    justify-content: center; }
     #contactUs p img {
       padding: 5px;
       height: 15px; }
