@@ -68,8 +68,8 @@ nav {
     flex-flow: row nowrap;
     justify-content: space-between;
     width: 100%;
-    border-top: 1px solid black;
-    border-bottom: 1px solid black;
+    border-top: 1px solid $gold;
+    border-bottom: 1px solid $gold;
   }
   p {
     margin: 5px;
@@ -83,16 +83,16 @@ nav {
   width: 100%;
   display: flex;
   flex-flow: row nowrap;
-  border-bottom: 1px solid black;
+  border-bottom: 1px solid $gold;
   img {
     width: 75%;
     height: 75%;
-    border-left: 1px solid black;
+    border-left: 1px solid $gold;
   }
   #highlights {
     padding: 5px;
     width: 25%;
-    border: 1px solid black;
+    border: 1px solid $gold;
     border-top: none;
     border-bottom: none;
   }
@@ -124,7 +124,7 @@ nav {
   #mapWrap {
     padding: 8px;
     height: 60%;
-    border: 1px solid black;
+    border: 1px solid $gold;
     #map {
       height: 200px;
       width: 100%;
