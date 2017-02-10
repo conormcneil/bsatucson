@@ -5,9 +5,9 @@
   flex-flow: row nowrap;
   align-items: center; }
   .teamMember img {
+    box-shadow: 1px 1px 3px grey;
     margin: 50px;
-    height: 155px;
-    width: 115px; }
+    height: 175px; }
 
 #meetOurTeamContactUs {
   display: flex;

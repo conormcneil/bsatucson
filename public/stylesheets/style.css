@@ -4,7 +4,8 @@ body {
   padding: 0;
   max-width: 1000px;
   font-family: "Raleway", sans-serif;
-  color: rgba(0, 0, 0, 0.77); }
+  color: rgba(0, 0, 0, 0.77);
+  color: #01494f; }
 
 a {
   color: inherit;
