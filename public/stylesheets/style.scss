@@ -99,7 +99,8 @@ nav {
 #contactUs {
   display: flex;
   flex-flow: row nowrap;
-  justify-content: space-around;
+  justify-content: space-between;
+  margin: 0 auto;
   p {
     margin: 0;
     display: flex;
