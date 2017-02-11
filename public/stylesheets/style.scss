@@ -26,18 +26,18 @@ button {
 .section {
   padding: 5px;
   min-height: 50vh;
-  // background: #FDD835;
 }
 .section-alt {
   padding: 5px;
   min-height: 50vh;
-  // background: #00695C;
-  // color: white;
 }
 nav {
   font-variant: small-caps;
-  // font-size: 1.2em;
-  text-shadow: 1px 1px 3px grey;
+  font-size: 1.1em;
+  text-shadow: 0px 0px 1px $gold;
+}
+iframe {
+  box-shadow: 1px 1px 2px $gold;
 }
 #desktopNav {
   display: flex;
@@ -60,7 +60,6 @@ nav {
       top: 50px;
       width: 200px;
       font-size: 1.8em;
-      text-shadow: 1px 1px 3px grey;
     }
   }
   .links {
@@ -111,7 +110,7 @@ nav {
     justify-content: center;
     img {
       padding: 5px;
-      height: 15px;
+      height: 25px;
     }
   }
 }
@@ -160,17 +159,18 @@ nav {
   }
 }
 #contactUsMain {
+  padding-bottom: 25px;
   display: flex;
   flex-flow: row nowrap;
   justify-content: space-around;
   align-items: center;
-  height: 350px;
-  width: 100%;
+  width: calc(100% - 2px);
   border: 1px solid $gold;
+  border-top: none;
 }
 
 #contactUsDetails {
-  text-shadow: 1px 1px 3px grey;
+  text-shadow: 0px 0px 1px $gold;
 }
 
 

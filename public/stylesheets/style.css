@@ -28,7 +28,11 @@ button {
 
 nav {
   font-variant: small-caps;
-  text-shadow: 1px 1px 3px grey; }
+  font-size: 1.1em;
+  text-shadow: 0px 0px 1px #b19748; }
+
+iframe {
+  box-shadow: 1px 1px 2px #b19748; }
 
 #desktopNav {
   display: flex;
@@ -49,8 +53,7 @@ nav {
       right: 45px;
       top: 50px;
       width: 200px;
-      font-size: 1.8em;
-      text-shadow: 1px 1px 3px grey; }
+      font-size: 1.8em; }
   #desktopNav .links {
     display: flex;
     flex-flow: row nowrap;
@@ -95,7 +98,7 @@ nav {
     justify-content: center; }
     #contactUs .contactInfo img {
       padding: 5px;
-      height: 15px; }
+      height: 25px; }
 
 #content {
   margin-top: 10px;
@@ -135,16 +138,17 @@ nav {
       width: 70%; }
 
 #contactUsMain {
+  padding-bottom: 25px;
   display: flex;
   flex-flow: row nowrap;
   justify-content: space-around;
   align-items: center;
-  height: 350px;
-  width: 100%;
-  border: 1px solid #b19748; }
+  width: calc(100% - 2px);
+  border: 1px solid #b19748;
+  border-top: none; }
 
 #contactUsDetails {
-  text-shadow: 1px 1px 3px grey; }
+  text-shadow: 0px 0px 1px #b19748; }
 
 .mobile {
   display: none !important; }
