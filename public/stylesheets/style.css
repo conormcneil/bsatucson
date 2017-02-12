@@ -211,5 +211,27 @@ iframe {
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between; } }
+#mainContent {
+  display: flex; }
+  #mainContent #ourServices {
+    padding: 5px;
+    border: 1px solid #b19748;
+    width: 35%; }
+
+#team {
+  display: flex;
+  flex-direction: column;
+  align-items: center; }
+
+.teamMember {
+  padding: 13px;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: center; }
+  .teamMember img {
+    box-shadow: 1px 1px 3px #b19748;
+    margin: 10px;
+    height: 175px; }
 
 /*# sourceMappingURL=style.css.map */

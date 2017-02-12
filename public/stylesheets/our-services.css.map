@@ -1,7 +1,0 @@
-{
-"version": 3,
-"mappings": "AAIA,YAAa;EACX,OAAO,EAAE,IAAI;EACb,yBAAa;IACX,OAAO,EAAE,GAAG;IACZ,MAAM,EAAE,iBAAe;IACvB,KAAK,EAAE,GAAG",
-"sources": ["our-services.scss"],
-"names": [],
-"file": "our-services.css"
-}
