@@ -260,10 +260,19 @@ iframe {
 // Our Services
 #mainContent {
   display: flex;
+  justify-content: space-between;
   #ourServices {
     padding: 5px;
     border: 1px solid $gold;
     width: 35%;
+  }
+  #servicesWrap {
+    width: 60%;
+    height: auto;
+    img {
+      height: 100%;
+      width: 100%;
+    }
   }
 }
 

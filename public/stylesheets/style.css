@@ -212,11 +212,18 @@ iframe {
     flex-flow: row nowrap;
     justify-content: space-between; } }
 #mainContent {
-  display: flex; }
+  display: flex;
+  justify-content: space-between; }
   #mainContent #ourServices {
     padding: 5px;
     border: 1px solid #b19748;
     width: 35%; }
+  #mainContent #servicesWrap {
+    width: 60%;
+    height: auto; }
+    #mainContent #servicesWrap img {
+      height: 100%;
+      width: 100%; }
 
 #team {
   display: flex;
