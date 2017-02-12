@@ -138,14 +138,14 @@ iframe {
       width: 70%; }
 
 #contactUsMain {
-  padding-bottom: 25px;
+  margin-top: 10px;
+  padding: 25px;
+  width: calc(100% - 52px);
   display: flex;
   flex-flow: row nowrap;
   justify-content: space-around;
   align-items: center;
-  width: calc(100% - 2px);
-  border: 1px solid #b19748;
-  border-top: none; }
+  border: 1px solid #b19748; }
 
 #contactUsDetails {
   text-shadow: 0px 0px 1px #b19748; }

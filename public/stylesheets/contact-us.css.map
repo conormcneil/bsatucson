@@ -1,7 +1,7 @@
 {
 "version": 3,
-"mappings": "AAAA,cAAe;EACb,OAAO,EAAE,IAAI;EACb,SAAS,EAAE,UAAU;EACrB,eAAe,EAAE,YAAY;EAC7B,WAAW,EAAE,MAAM;EACnB,MAAM,EAAE,KAAK;EACb,KAAK,EAAE,IAAI;;AAIb,iBAAkB;EAChB,WAAW,EAAE,gBAAgB",
-"sources": ["contact-us.scss"],
+"mappings": "",
+"sources": [],
 "names": [],
 "file": "contact-us.css"
 }
