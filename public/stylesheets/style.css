@@ -143,8 +143,8 @@ iframe {
   align-items: center;
   border: 1px solid #b19748; }
 
-#contactUsDetails {
-  text-shadow: 0px 0px 1px #b19748; }
+#contactUsDetails h1 {
+  color: #b19748; }
 
 .mobile {
   display: none !important; }
@@ -233,5 +233,8 @@ iframe {
     box-shadow: 1px 1px 3px #b19748;
     margin: 10px;
     height: 175px; }
+
+.name {
+  color: #b19748; }
 
 /*# sourceMappingURL=style.css.map */

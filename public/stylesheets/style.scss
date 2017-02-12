@@ -165,8 +165,10 @@ iframe {
   border: 1px solid $gold;
 }
 
-#contactUsDetails {
-  text-shadow: 0px 0px 1px $gold;
+#contactUsDetails {;
+  h1 {
+    color: $gold;
+  }
 }
 
 
@@ -284,4 +286,7 @@ iframe {
     margin: 10px;
     height: 175px;
   }
+}
+.name {
+  color: $gold;
 }
