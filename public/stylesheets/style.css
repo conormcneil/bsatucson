@@ -4,7 +4,6 @@ body {
   padding: 0;
   max-width: 1000px;
   font-family: "Raleway", sans-serif;
-  color: rgba(0, 0, 0, 0.77);
   color: #01494f; }
 
 a {
@@ -48,12 +47,9 @@ iframe {
     #desktopNav #header img {
       width: 40%;
       height: 40%; }
-    #desktopNav #header h2 {
-      position: absolute;
-      right: 45px;
-      top: 50px;
-      width: 200px;
-      font-size: 1.8em; }
+  #desktopNav h2 {
+    margin: 0;
+    margin-bottom: 10px; }
   #desktopNav .links {
     display: flex;
     flex-flow: row nowrap;

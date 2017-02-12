@@ -8,7 +8,6 @@ body {
   padding: 0;
   max-width: 1000px;
   font-family: $fontMain;
-  color: rgba(0,0,0,0.77);
   color: $teal;
 }
 a {
@@ -54,13 +53,10 @@ iframe {
       width: 40%;
       height: 40%;
     }
-    h2 {
-      position: absolute;
-      right: 45px;
-      top: 50px;
-      width: 200px;
-      font-size: 1.8em;
-    }
+  }
+  h2 {
+    margin: 0;
+    margin-bottom: 10px;
   }
   .links {
     display: flex;

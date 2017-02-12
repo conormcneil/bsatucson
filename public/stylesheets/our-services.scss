@@ -1,39 +1,12 @@
+$fontMain: 'Raleway', sans-serif;
+$teal: #01494f;
+$gold: #b19748;
+
 #mainContent {
   display: flex;
   #ourServices {
-    margin: 5px;
     padding: 5px;
-    border: 1px solid black;
-    border-radius: 5px;
+    border: 1px solid $gold;
     width: 35%;
   }
-  div {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    p {
-      width: 80%;
-    }
-  }
-}
-.contactUs {
-  display: flex;
-  flex-flow: row-reverse;
-  main {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    p {
-      font-size: 1.2em;
-      width: 70%;
-    }
-  }
-}
-#mapWrap {
-  padding: 5px;
-  height: 60%;
-  width: 45%;
-  border: 1px solid black;
-  border-radius: 3px;
 }
