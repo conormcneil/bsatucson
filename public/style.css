@@ -45,8 +45,8 @@ iframe {
     justify-content: center;
     width: 100%; }
     #desktopNav #header img {
-      width: 40%;
-      height: 40%; }
+      width: 400px;
+      height: 300px; }
   #desktopNav h2 {
     margin: 0;
     margin-bottom: 10px; }
@@ -146,6 +146,39 @@ iframe {
 #contactUsDetails h1 {
   color: #b19748; }
 
+#mainContent {
+  display: flex;
+  justify-content: space-between; }
+  #mainContent #ourServices {
+    padding: 5px;
+    border: 1px solid #b19748;
+    width: 35%; }
+  #mainContent #servicesWrap {
+    width: 60%;
+    height: auto; }
+    #mainContent #servicesWrap img {
+      height: 100%;
+      width: 100%; }
+
+#team {
+  display: flex;
+  flex-direction: column;
+  align-items: center; }
+
+.teamMember {
+  padding: 13px;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: center; }
+  .teamMember img {
+    box-shadow: 1px 1px 3px #b19748;
+    margin: 10px;
+    height: 175px; }
+
+.name {
+  color: #b19748; }
+
 .mobile {
   display: none !important; }
 
@@ -211,37 +244,5 @@ iframe {
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between; } }
-#mainContent {
-  display: flex;
-  justify-content: space-between; }
-  #mainContent #ourServices {
-    padding: 5px;
-    border: 1px solid #b19748;
-    width: 35%; }
-  #mainContent #servicesWrap {
-    width: 60%;
-    height: auto; }
-    #mainContent #servicesWrap img {
-      height: 100%;
-      width: 100%; }
-
-#team {
-  display: flex;
-  flex-direction: column;
-  align-items: center; }
-
-.teamMember {
-  padding: 13px;
-  display: flex;
-  flex-flow: row nowrap;
-  justify-content: space-between;
-  align-items: center; }
-  .teamMember img {
-    box-shadow: 1px 1px 3px #b19748;
-    margin: 10px;
-    height: 175px; }
-
-.name {
-  color: #b19748; }
 
 /*# sourceMappingURL=style.css.map */

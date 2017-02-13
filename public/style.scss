@@ -50,8 +50,8 @@ iframe {
     justify-content: center;
     width: 100%;
     img {
-      width: 40%;
-      height: 40%;
+      width: 400px;
+      height: 300px;
     }
   }
   h2 {
@@ -171,6 +171,47 @@ iframe {
   }
 }
 
+// Our Services
+#mainContent {
+  display: flex;
+  justify-content: space-between;
+  #ourServices {
+    padding: 5px;
+    border: 1px solid $gold;
+    width: 35%;
+  }
+  #servicesWrap {
+    width: 60%;
+    height: auto;
+    img {
+      height: 100%;
+      width: 100%;
+    }
+  }
+}
+
+// Meet Our Team
+#team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.teamMember {
+  padding: 13px;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: center;
+  img {
+    box-shadow: 1px 1px 3px $gold;
+    margin: 10px;
+    height: 175px;
+  }
+}
+.name {
+  color: $gold;
+}
+
 
 // Responsive CSS
 .mobile {
@@ -249,53 +290,4 @@ iframe {
     flex-flow: row nowrap;
     justify-content: space-between;
   }
-}
-
-
-
-
-
-
-
-// Our Services
-#mainContent {
-  display: flex;
-  justify-content: space-between;
-  #ourServices {
-    padding: 5px;
-    border: 1px solid $gold;
-    width: 35%;
-  }
-  #servicesWrap {
-    width: 60%;
-    height: auto;
-    img {
-      height: 100%;
-      width: 100%;
-    }
-  }
-}
-
-
-
-// Meet Our Team
-#team {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.teamMember {
-  padding: 13px;
-  display: flex;
-  flex-flow: row nowrap;
-  justify-content: space-between;
-  align-items: center;
-  img {
-    box-shadow: 1px 1px 3px $gold;
-    margin: 10px;
-    height: 175px;
-  }
-}
-.name {
-  color: $gold;
 }
