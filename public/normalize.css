@@ -43,7 +43,7 @@ section {
 
 /**
  * Correct the font size and margin on `h1` elements within `section` and
- * `article` contexts in Chrome, Firefox, and Safari.
+ * `article` contexts in Chrome, Firefox & Safari.
  */
 
 h1 {
@@ -119,7 +119,7 @@ a:hover {
 
 /**
  * 1. Remove the bottom border in Firefox 39-.
- * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera & Safari.
  */
 
 abbr[title] {
@@ -138,7 +138,7 @@ strong {
 }
 
 /**
- * Add the correct font weight in Chrome, Edge, and Safari.
+ * Add the correct font weight in Chrome, Edge & Safari.
  */
 
 b,
@@ -271,7 +271,7 @@ input { /* 1 */
 }
 
 /**
- * Remove the inheritance of text transform in Edge, Firefox, and IE.
+ * Remove the inheritance of text transform in Edge, Firefox & IE.
  * 1. Remove the inheritance of text transform in Firefox.
  */
 
@@ -317,7 +317,7 @@ button:-moz-focusring,
 }
 
 /**
- * Change the border, margin, and padding in all browsers (opinionated).
+ * Change the border, margin & padding in all browsers (opinionated).
  */
 
 fieldset {
@@ -344,7 +344,7 @@ legend {
 
 /**
  * 1. Add the correct display in IE 9-.
- * 2. Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ * 2. Add the correct vertical alignment in Chrome, Firefox & Opera.
  */
 
 progress {
@@ -414,7 +414,7 @@ textarea {
 
 /*
  * Add the correct display in IE 9-.
- * 1. Add the correct display in Edge, IE, and Firefox.
+ * 1. Add the correct display in Edge, IE & Firefox.
  */
 
 details, /* 1 */
