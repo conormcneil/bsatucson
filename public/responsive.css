@@ -1,23 +1,74 @@
-/*
-Errno::ENOENT: No such file or directory - repsonsive.scss
+.mobile {
+  display: none !important; }
 
-Backtrace:
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/lib/sass/plugin/compiler.rb:484:in `read'
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/lib/sass/plugin/compiler.rb:484:in `update_stylesheet'
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/lib/sass/plugin/compiler.rb:215:in `block in update_stylesheets'
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/lib/sass/plugin/compiler.rb:209:in `each'
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/lib/sass/plugin/compiler.rb:209:in `update_stylesheets'
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/lib/sass/plugin/compiler.rb:294:in `watch'
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/lib/sass/plugin.rb:109:in `method_missing'
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/lib/sass/exec/sass_scss.rb:360:in `watch_or_update'
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/lib/sass/exec/sass_scss.rb:51:in `process_result'
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/lib/sass/exec/base.rb:52:in `parse'
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/lib/sass/exec/base.rb:19:in `parse!'
-/Library/Ruby/Gems/2.0.0/gems/sass-3.4.22/bin/sass:13:in `<top (required)>'
-/usr/local/bin/sass:23:in `load'
-/usr/local/bin/sass:23:in `<main>'
-*/
-body:before {
-  white-space: pre;
-  font-family: monospace;
-  content: "Errno::ENOENT: No such file or directory - repsonsive.scss"; }
+@media (min-width: 320px) {
+  body {
+    background: red; }
+
+  .desktop {
+    display: none !important; }
+
+  .mobile {
+    display: flex !important; }
+
+  #mobileNav {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    background: white; }
+    #mobileNav #logo {
+      width: 100%; }
+    #mobileNav #contactUsMobile {
+      width: 100%;
+      display: flex;
+      flex-flow: row nowrap;
+      justify-content: space-around; }
+      #mobileNav #contactUsMobile p {
+        margin: 0;
+        display: flex;
+        height: 30px;
+        align-items: center; }
+      #mobileNav #contactUsMobile img {
+        height: 15px;
+        width: 15px; }
+
+  #indexMain {
+    flex-flow: column;
+    border: none; }
+    #indexMain img {
+      width: 100%;
+      border: none; }
+    #indexMain #highlights {
+      margin: 0 auto;
+      padding: 0;
+      border: none;
+      width: 95%;
+      text-align: center; }
+
+  #content {
+    width: 100%;
+    height: 2200px;
+    padding: 0;
+    flex-flow: column-reverse; }
+    #content main {
+      height: 1800px;
+      width: 100%; }
+      #content main #features {
+        width: 100%;
+        flex-flow: column; }
+        #content main #features .feature {
+          margin-bottom: 25px; }
+    #content #mapWrap {
+      border: none; }
+
+  .mobile-links {
+    padding: 3px;
+    width: calc(100% - 24px);
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between; } }
+@media (min-width: 414px) {
+  body {
+    background: blue; } }
+
+/*# sourceMappingURL=responsive.css.map */
