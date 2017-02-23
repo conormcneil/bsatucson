@@ -7,7 +7,7 @@ $gold: #b19748;
   display: none !important;
 }
 
-@media(min-width:320px) {
+@media(max-width:728px) {
   body {
     margin: 0;
     padding: 0;
@@ -22,6 +22,7 @@ $gold: #b19748;
     display: flex;
     flex-flow: column;
     align-items: center;
+    justify-content: center;
     #logo {
       width: 100%;
     }
@@ -108,6 +109,9 @@ $gold: #b19748;
       text-align: center;
       font-size: 0.8em;
       width: 20%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
   }
   #services {
@@ -129,8 +133,8 @@ $gold: #b19748;
     }
   }
 }
-@media(min-width:414px) {
-  body {
-    background: blue;
-  }
-}
+// @media(min-width:414px) {
+//   body {
+//     background: blue;
+//   }
+// }
