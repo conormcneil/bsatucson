@@ -2,9 +2,6 @@
   display: none !important; }
 
 @media (min-width: 320px) {
-  body {
-    background: red; }
-
   .desktop {
     display: none !important; }
 
@@ -14,8 +11,7 @@
   #mobileNav {
     display: flex;
     flex-flow: column;
-    align-items: center;
-    background: white; }
+    align-items: center; }
     #mobileNav #logo {
       width: 100%; }
     #mobileNav #contactUsMobile {
@@ -62,11 +58,18 @@
       border: none; }
 
   .mobile-links {
+    background: white;
     padding: 3px;
-    width: calc(100% - 24px);
+    width: 100%;
     display: flex;
     flex-flow: row nowrap;
-    justify-content: space-between; } }
+    justify-content: space-between; }
+    .mobile-links .mobile-link {
+      padding: 0;
+      margin: 0;
+      text-align: center;
+      font-size: 0.8em;
+      width: 20%; } }
 @media (min-width: 414px) {
   body {
     background: blue; } }
