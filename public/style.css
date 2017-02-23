@@ -146,17 +146,17 @@ iframe {
 #contactUsDetails h1 {
   color: #b19748; }
 
-#mainContent {
+#services {
   display: flex;
   justify-content: space-between; }
-  #mainContent #ourServices {
+  #services #ourServices {
     padding: 5px;
     border: 1px solid #b19748;
     width: 35%; }
-  #mainContent #servicesWrap {
+  #services #servicesWrap {
     width: 60%;
     height: auto; }
-    #mainContent #servicesWrap img {
+    #services #servicesWrap img {
       height: 100%;
       width: 100%; }
 
